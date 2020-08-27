@@ -21,4 +21,8 @@
     <ApiKey>ZhEaIsNsAaBn.Exceptions</ApiKey>
   </PropertyGroup>
 
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>D:\Workspace\ArabFinanceAPI\ArabFinance\ZhEaIsNsAaBn\ZhEaIsNsAaBn.Exceptions\ZhEaIsNsAaBn.Exceptions\</OutputPath>
+  </PropertyGroup>
+
 </Project>

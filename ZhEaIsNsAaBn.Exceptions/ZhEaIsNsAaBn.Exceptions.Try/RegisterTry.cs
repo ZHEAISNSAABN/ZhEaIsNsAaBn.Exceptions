@@ -9,16 +9,9 @@ namespace ZhEaIsNsAaBn.Exceptions.DependencyInjection
 
     using ZhEaIsNsAaBn.Exceptions;
 
-    public class TryRegister
+    public static class RegisterTry
     {
-        private readonly IUnityContainer container;
-
-        public TryRegister(IUnityContainer container)
-        {
-            this.container = container;
-        }
-
-        public void Register()
+        public static void AddTry(this IUnityContainer container)
         {
             container.RegisterSingleton<ITry, Try>();
         }
