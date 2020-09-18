@@ -21,13 +21,14 @@
     <Product>ZhEaIsNsAaBn.Exceptions</Product>
     <Company>ZhEaIsNsAaBn</Company>
     <Authors>ZhEaIsNsAaBn</Authors>
-    <Version>2.0.0</Version>
+    <Version>2.0.0.2</Version>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
 
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
     <OutputPath>D:\Workspace\ArabFinanceAPI\ArabFinance\ZhEaIsNsAaBn\ZhEaIsNsAaBn.Exceptions\ZhEaIsNsAaBn.Exceptions.Try</OutputPath>
+    <WarningLevel>0</WarningLevel>
   </PropertyGroup>
 
 </Project>
